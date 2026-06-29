@@ -4,7 +4,7 @@ Erste echte Kundenwebsite – entwickelt für Augarten Eis, eine Eisdiele in Wie
 Das Projekt startete als Design in Lovable.dev, wurde aber komplett neu in 
 reinem HTML & CSS aufgebaut, da der generierte Code zu unübersichtlich war.
 
-🌐 **[augarten-eis.at](https://augarten-eis.at)**
+🌐 **[augarten-eis.at](https://augarten-eis.pages.dev)**
 
 ---
 
